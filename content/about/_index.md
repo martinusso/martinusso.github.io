@@ -1,10 +1,17 @@
 +++
 layout = "single"
 title = "Breno Martinusso"
+description = "Software Engineer with 20+ years of experience, focused on architecture, scale and technical leadership."
 +++
 
-I'm a Brazilian software engineer with a strong drive to create impact through innovative solutions and strategic improvements.
+Software Engineer with 20+ years of experience.
+I focus on architecture, scale and technical leadership.
 
-With over two decades of experience, I have led projects that not only solve complex technical challenges but also drive measurable outcomes for products and teams.
+---
 
-You can find me on [GitHub](https://github.com/martinusso) or [LinkedIn](https://linkedin.com/in/martinusso).
+*Engenheiro de software com mais de 20 anos de experiência.
+Meu foco é arquitetura, escala e liderança técnica.*
+
+---
+
+[GitHub](https://github.com/martinusso) · [LinkedIn](https://linkedin.com/in/martinusso)
